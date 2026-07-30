@@ -25,7 +25,7 @@ function handleOptionClick(event) {
     const clickedIndex = Array.from(optionImages).indexOf(clickedImage);
 
     // Reset results and display "Wait..."
-    userResult.src = botResult.src = "rock.png";
+    userResult.src = botResult.src = "./assets/rock.png";
     result.textContent = "⏳Wait⏳...";
 
     // Activate clicked image and deactivate others
